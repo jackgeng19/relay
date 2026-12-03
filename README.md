@@ -85,10 +85,10 @@ borderline transcripts, so one vote wasn't trustworthy.
 
 | run | pass^1 | pass^3 | agent cost / conversation |
 |---|---|---|---|
-| claude-haiku-5-5, before fixes (19 x 3) | 91% | 90% | $0.001 |
-| claude-haiku-5-5, after fixes (19 x 3) | 95% | 84% | $0.001 |
+| claude-haiku-5-5, before fixes (19 x 3) | 91% | 90% | $0.0011 |
+| claude-haiku-5-5, after fixes (19 x 3) | 95% | 84% | $0.0011 |
 | claude-opus-5-5 on the 7 hardest/new scenarios, after fixes (7 x 3) | 90% * | 86% * | $0.042 |
-| claude-haiku-5-5, re-check of the two fixed scenarios (2 x 5) | 100% | 100% | $0.001 |
+| claude-haiku-5-5, re-check of the two fixed scenarios (2 x 5) | 100% | 100% | $0.0012 |
 
 \* Before a judge-rubric correction. Re-judging the same transcripts with the corrected rubric (see
 "wrong order number" below) moves Opus to 21/21 and Haiku to 55/57. Haiku's pass^3 fell after the fixes
