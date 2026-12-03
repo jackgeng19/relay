@@ -1,0 +1,32 @@
+[project]
+name = "relay-agent"
+version = "0.1.0"
+description = "A customer-support agent wired to company systems over MCP, with a policy engine, approvals, a tamper-evident audit log, tracing, and simulated-customer evals."
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=2.0",
+  "mcp>=2.0",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "opentelemetry-sdk>=1.25",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+otlp = ["opentelemetry-exporter-otlp>=1.25"]
+
+[project.scripts]
+relay = "relay.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+relay = ["kb/*.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
